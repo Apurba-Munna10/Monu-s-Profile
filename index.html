@@ -3,98 +3,90 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-	<!-- Website Title -->
-    <title>Monu - Professional web designer and Developer</title>
-    <!-- Bootstrap -->
-    <link href="assets/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-	<!-- Font-Awesome -->
-    <link href="assets/font-awesome/css/font-awesome.min.css" rel="stylesheet">
-	<!-- Lightbox -->
-	<link href="assets/lightbox/css/lightbox.css" rel="stylesheet">
-    <!-- Text Rotator-->
-	<link href="assets/textrotator/simpletextrotator.css" rel="stylesheet">
-	<!-- FlexSlider -->
-    <link href="assets/flexslider/flexslider.css" rel="stylesheet">
-	<!-- Theme Style -->
-    <link href="css/style.css" rel="stylesheet">
-	<!-- Animations -->
-    <link href="css/animate.css" rel="stylesheet">
-	<!-- Custom Favicon -->
-	<link href="img/favicon.ico" rel="shortcut icon" type="image/x-icon" /> 
-    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-    <script src="assets/html5shiv/html5shiv.js"></script>
-    <script src="assets/respond/respond.min.js"></script>
-    <![endif]-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apurba Munna &mdash; Web Developer &amp; Designer</title>
 
+    <!-- Preconnect for font performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS -->
+    <link href="assets/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <link href="assets/lightbox/css/lightbox.css" rel="stylesheet">
+    <link href="assets/textrotator/simpletextrotator.css" rel="stylesheet">
+
+    <!-- Theme -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="img/favicon.ico" rel="shortcut icon" type="image/x-icon">
   </head>
-    <body id="top">
-
-      <!-- ****************************** Preloader ************************** -->
-      <div id="preloader"></div>
+  <body id="top">
 
 
-	  	<!-- ==========================
-        HEADER SECTION 
-        =========================== -->
-        <header id="home">
-		    <!-- creative menu -->
-            <div class="container-fluid">
-              <div class="row">
-                <div class="menu-wrap">
-				<nav class="menu">
-				    <!-- Menu Links -->
-					<div class="icon-list">
-						<a href="index.html#home"><i class="fa fa-fw fa-home"></i><span>Home</span></a>
-						<a href="index.html#about"><i class="fa fa-fw fa-quote-left"></i><span>About</span></a>
-						<a href="index.html#service"><i class="fa fa-fw fa-globe"></i><span>Service</span></a>
-						<a href="https://drive.google.com/file/d/1lKMjoMf1-UNEv55oLcWNSarfBjoT44BK/view?usp=sharing"><i class="fa fa-fw fa-picture-o"></i><span>Portfolio</span></a>
-						<a href="index.html#blog"><i class="fa fa-fw fa-rss"></i><span>Blog</span></a>
-						<a href="index.html#contact"><i class="fa fa-fw fa-envelope-o"></i><span>Contact</span></a>
-					</div>
-				</nav>
-			    </div>
-			    <button class="menu-button" id="open-button"></button><!-- menu button -->
-              </div><!--/row-->
-            </div><!--/container-->
-		  <!-- Header Image -->
-          <section class="hero" id="hero">
-            <div class="container">
-			  <!-- Slider Button (don't edit!)-->
-              <div class="row">
-                <div class="col-md-12 text-right navicon">
-                  <a id="nav-toggle" class="nav_slide_button" href="index.html#"><span></span></a>
-                </div>
-              </div>
-			  <!-- HEADER HEADLINE -->
-              <div class="row">
-                <div class="col-md-8 col-md-offset-1 col-sm-10 col-sm-offset-1 col-xs-12 inner">
-                  <h1 class="animated fadeInDown">
-                    <span style="color:#E04343;">A</span>P<span style="color:#E04343;">U</span>RB<span style="color:#E04343;">A</span><br/>
-                    <span><span style="color:#342c80;">M</span>U<span style="color:#39418b">N</span>N<span style="color:#485da3;">A</span></span>
-                  </h1><!-- Title -->
-                  <h3 class="animated fadeInUp delay-05s"><span class="rotate">Web Developer,Graphic Designer,Tech Enthusiast</span></h3><!-- Text Rotator -->
-                </div>
-              </div>
-			  <!-- Learn More Button -->
-              <div class="row">
-                <div class="col-md-6 col-md-offset-3 col-sm-8 col-sm-offset-2 col-xs-12 text-center">
-                  <a href="index.html#about" class="scrollto wow fadeInUp delay-5s ">
-			            <p>SEE MORE</p>
-			            <p class="scrollto--arrow"><img src="img/scroll-down.png" alt="scroll down arrow"></p>
-			        </a>
-                </div>
-              </div>
-            </div>
-          </section> 
-		  <!-- Header Image End -->
-        </header>
-		<!-- ==========================
-        HEADER SECTION END  
-        =========================== -->
+    <!-- ============================================================
+         PRELOADER
+    ============================================================ -->
+    <div id="preloader">
+      <div class="preloader-inner">
+        <div class="preloader-dot"></div>
+        <div class="preloader-dot"></div>
+        <div class="preloader-dot"></div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         NAVBAR
+    ============================================================ -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo" aria-label="Apurba Munna home">AM</a>
+        <ul class="nav-links" id="nav-links" role="list">
+          <li><a href="#home"      class="nav-link active">Home</a></li>
+          <li><a href="#about"     class="nav-link">About</a></li>
+          <li><a href="#service"   class="nav-link">Services</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#blog"      class="nav-link">Projects</a></li>
+          <li><a href="#contact"   class="nav-link">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="nav-toggle-btn" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section class="hero" id="home">
+      <div class="hero-blob hero-blob--1" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob--2" aria-hidden="true"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="hero-eyebrow fade-in">Hello, I&rsquo;m</span>
+          <h1 class="hero-title fade-in delay-1">
+            Apurba<br><span class="text-primary">Munna</span>
+          </h1>
+          <p class="hero-subtitle fade-in delay-2">
+            I&rsquo;m a&nbsp;<strong><span class="rotate">Web Developer,Graphic Designer,Tech Enthusiast</span></strong>
+          </p>
+          <div class="hero-actions fade-in delay-3">
+            <a href="#contact" class="btn btn-primary">Get In Touch <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+            <a href="https://drive.google.com/file/d/1lKMjoMf1-UNEv55oLcWNSarfBjoT44BK/view?usp=sharing"
+               target="_blank" rel="noopener noreferrer" class="btn btn-outline">View Resume <i class="fa fa-external-link" aria-hidden="true"></i></a>
+          </div>
+          <div class="hero-stats fade-in delay-3">
+            <div class="hero-stat"><strong>3+</strong><span>Years Experience</span></div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat"><strong>10+</strong><span>Projects Completed</span></div>
+            <div class="hero-stat-divider" aria-hidden="true"></div>
+            <div class="hero-stat"><strong>Lvl 3</strong><span>Certified Designer</span></div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="hero-scroll" aria-label="Scroll to About section">
+        <i class="fa fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </section>
 		
 		
 		
@@ -102,575 +94,385 @@
 		<!-- ==========================
         ABOUT SECTION  
         =========================== -->
-        <section class="intro text-center section-padding color-bg" id="about">
-          <div class="container">
-		    <!-- WELCOME TEXT -->
-            <div class="row">
-              <div class="col-md-8 col-md-offset-2 col-sm-10 col-sm-offset-1 col-xs-12 wp1">
-                <h1 class="arrow">A little <span>about</span> me</h1><!-- Headline -->
-				<!-- about / welcome text -->
-                <p>I am enough of an artist to draw freely upon my imagination. The point is that when I see a sunset or a <a href="#">waterfall</a> or something, for a split second it's so great, because for a little bit I'm out of my brain, and it's got nothing to do with me. I'm not trying to figure it out, you know what I mean? And I wonder if I can somehow find a way to maintain that mind stillness.</p>
+    <!-- ============================================================
+         ABOUT SECTION
+    ============================================================ -->
+    <section class="section section-about" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">A little <span class="text-primary">about</span> me</h2>
+          <p class="section-subtitle">Passionate creator building digital experiences that matter</p>
+        </div>
+        <div class="about-intro reveal">
+          <p>I am enough of an artist to draw freely upon my imagination. The point is that when I see a sunset or a waterfall, for a split second it&rsquo;s so great &mdash; for a little bit I&rsquo;m out of my brain and it&rsquo;s got nothing to do with me. I wonder if I can find a way to maintain that mind stillness.</p>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <!-- ============================================================
+         SERVICES SECTION
+    ============================================================ -->
+    <section class="section section-services" id="service">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What I Do</span>
+          <h2 class="section-title">I do amazing things <span class="text-primary">for clients</span></h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true"><i class="fa fa-briefcase"></i></div>
+            <h3 class="service-card__title">IT Trainer</h3>
+            <p class="service-card__desc">Experienced IT trainer delivering foundational computer education for beginners &mdash; covering Microsoft Office, internet usage, and digital literacy.</p>
+          </div>
+          <div class="service-card reveal delay-1">
+            <div class="service-card__icon" aria-hidden="true"><i class="fa fa-desktop"></i></div>
+            <h3 class="service-card__title">Web Developer</h3>
+            <p class="service-card__desc">Building modern, responsive, and user-friendly websites using HTML, CSS, JavaScript, and modern frameworks with clean, efficient code.</p>
+          </div>
+          <div class="service-card reveal delay-2">
+            <div class="service-card__icon" aria-hidden="true"><i class="fa fa-paint-brush"></i></div>
+            <h3 class="service-card__title">Graphic Designer</h3>
+            <p class="service-card__desc">Level 3 certified Graphic Designer creating logos, branding, social media assets, and marketing visuals using Adobe Photoshop &amp; Illustrator.</p>
+          </div>
+          <div class="service-card reveal delay-3">
+            <div class="service-card__icon" aria-hidden="true"><i class="fa fa-cog"></i></div>
+            <h3 class="service-card__title">IT Expert</h3>
+            <p class="service-card__desc">Knowledgeable IT professional providing comprehensive technology support and solutions for businesses and individuals, efficiently and effectively.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <!-- ============================================================
+         DEEPER ABOUT (FEATURES) SECTION
+    ============================================================ -->
+    <section class="section section-features">
+      <div class="container">
+        <div class="feature-row reveal">
+          <div class="feature-row__image">
+            <img src="img/about1.png" alt="Apurba Munna working on a project" loading="lazy">
+          </div>
+          <div class="feature-row__content">
+            <span class="section-tag">Who I Am</span>
+            <h3 class="feature-row__title">Deeper About Me</h3>
+	            <p>I&rsquo;m a curious and motivated individual who enjoys learning new things. I have a strong interest in technology, research, and problem solving &mdash; especially in AI, machine learning, and embedded systems.</p>
+            <p>I also think creatively, from business branding to design concepts. My goal is to continuously develop my skills, contribute to innovative projects, and build solutions that matter.</p>
+          </div>
+        </div>
+        <div class="feature-row feature-row--reverse reveal">
+          <div class="feature-row__image">
+            <img src="img/about2.png" alt="Graphic design work" loading="lazy">
+          </div>
+          <div class="feature-row__content">
+            <span class="section-tag">Design</span>
+            <h3 class="feature-row__title">Graphic Designer</h3>
+            <p>Level 3 certified Graphic Designer specialising in modern and visually impactful design &mdash; professional logos, branding, social media designs, and marketing visuals.</p>
+            <p>With a strong grasp of design principles, colour theory, and typography, I use Adobe Photoshop and Illustrator to bring creative concepts to life.</p>
+          </div>
+        </div>
+        <div class="feature-row reveal">
+          <div class="feature-row__image">
+            <img src="img/about3.png" alt="Technology and embedded systems" loading="lazy">
+          </div>
+          <div class="feature-row__content">
+            <span class="section-tag">Technology</span>
+            <h3 class="feature-row__title">Technology Enthusiast</h3>
+            <p>Passionate tech enthusiast exploring new technologies and digital innovations &mdash; from web development and AI to smart systems and IoT.</p>
+            <p>My curiosity drives me to understand how technology works and how it can solve real-life problems efficiently.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS SECTION
+    ============================================================ -->
+    <section class="section section-projects" id="blog">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">My Work</span>
+          <h2 class="section-title">My <span class="text-primary">Project</span> Details</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-card__image">
+              <img src="img/blog1.jpg" alt="Solar System Encyclopedia project" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true">
+                <span class="project-card__tag">HTML &amp; CSS</span>
               </div>
             </div>
-          </div>
-        </section>
-
-
-
-
-<!-- ==========================
-        SERVICE SECTION 
-        =========================== -->
-        <section class="features text-center section-padding" id="service">
-          <div class="container">
-        <!-- Headline -->
-            <div class="row">
-              <div class="col-md-12">
-                <h1 class="arrow">I do amazing things for clients</h1>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Solar System Encyclopedia</h3>
+              <p class="project-card__desc">A solar system encyclopedia built with HTML and CSS, using div elements styled to represent each planet with rich visual detail.</p>
+            </div>
+          </article>
+          <article class="project-card reveal delay-1">
+            <div class="project-card__image">
+              <img src="img/blog2.jpg" alt="App-controlled camera car with ESP-32" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true">
+                <span class="project-card__tag">IoT &amp; ESP32</span>
               </div>
             </div>
-            <div class="row">
-              <div class="col-md-12">
-          <div class="services">
-          <!-- Service Box 1 -->
-                  <div class="col-md-3 wp2 item">
-                    <div class="icon">
-                      <i class="fa fa-briefcase"></i><!-- Icon -->
-                    </div>
-                    <h2>Trainer</h2><!-- Title -->
-                    <p>I am an experienced IT trainer providing foundational computer education for beginners. My training covers essential skills such as basic computer operations, Microsoft Office applications, internet usage, and digital literacy.</p><!-- Description -->
-                  </div>
-          <!-- Service Box 2 -->
-                  <div class="col-md-3 wp2 item delay-05s">
-                    <div class="icon">
-                      <i class="fa fa-desktop"></i><!-- Icon -->
-                    </div>
-                    <h2>Web Developer</h2><!-- Title -->
-                    <p>I am a passionate Web Developer with a strong focus on building modern, responsive, and user-friendly websites. I work with technologies like HTML, CSS, JavaScript, and modern frameworks to create clean and efficient web solutions.</p><!-- Description -->
-                  </div>
-          <!-- Service Box 3 -->
-                  <div class="col-md-3 wp2 item delay-05s">
-                    <div class="icon">
-                      <i class="fa fa-paint-brush"></i><!-- Icon -->
-                    </div>
-                    <h2>Graphic Designer</h2><!-- Title -->
-                    <p>I am a certified Graphic Designer with a Level 3 qualification, offering professional training for beginners and intermediate learners. My training focuses on both creative design principles and practical skills, helping students learn tools like Adobe Photoshop and Illustrator while understanding real-world design concepts.</p><!-- Description -->
-                  </div>
-          <!-- Service Box 4 -->
-                  <div class="col-md-3 wp2 item delay-05s">
-                    <div class="icon">
-                      <i class="fa fa-cog"></i><!-- Icon -->
-                    </div>
-                    <h2>IT Expert</h2><!-- Title -->
-                    <p>I am a knowledgeable IT professional with expertise in various aspects of information technology. I provide comprehensive support and solutions for businesses and individuals, ensuring their technology needs are met efficiently and effectively.</p><!-- Description -->
-                  </div>
-          </div>
-                  <div class="clearfix"></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">App-Controlled Camera Car</h3>
+              <p class="project-card__desc">An ESP32-CAM powered camera car that streams live video to a smartphone while navigating remotely via a mobile app.</p>
+            </div>
+          </article>
+          <article class="project-card reveal delay-2">
+            <div class="project-card__image">
+              <img src="img/blog3.jpg" alt="Smart Watch with ESP-32" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true">
+                <span class="project-card__tag">Wearable Tech</span>
               </div>
             </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Smart Watch with ESP-32</h3>
+              <p class="project-card__desc">An ESP32-based smart watch exploring wearable technology &mdash; from beginner breadboard setups to advanced custom PCB designs.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CERTIFICATIONS SECTION
+    ============================================================ -->
+    <section class="section section-certifications" id="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Achieved <span class="text-primary">Certifications</span></h2>
+        </div>
+        <div class="portfolio-grid">
+          <div class="portfolio-item reveal">
+            <a href="img/portfolio/portfolio-01-large.jpg" data-lightbox="certifications" title="Certification 1">
+              <img src="img/portfolio/portfolio-01-thumbnail.jpg" alt="Certification 1" loading="lazy">
+              <div class="portfolio-item__overlay" aria-hidden="true"><i class="fa fa-search-plus"></i></div>
+            </a>
           </div>
-        </section>
+          <div class="portfolio-item reveal delay-1">
+            <a href="img/portfolio/portfolio-02-large.jpg" data-lightbox="certifications" title="Certification 2">
+              <img src="img/portfolio/portfolio-02-thumbnail.jpg" alt="Certification 2" loading="lazy">
+              <div class="portfolio-item__overlay" aria-hidden="true"><i class="fa fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div class="portfolio-item reveal delay-2">
+            <a href="img/portfolio/portfolio-03-large.jpg" data-lightbox="certifications" title="Certification 3">
+              <img src="img/portfolio/portfolio-03-thumbnail.jpg" alt="Certification 3" loading="lazy">
+              <div class="portfolio-item__overlay" aria-hidden="true"><i class="fa fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div class="portfolio-item reveal delay-3">
+            <a href="img/portfolio/portfolio-04-large.jpg" data-lightbox="certifications" title="Certification 4">
+              <img src="img/portfolio/portfolio-04-thumbnail.jpg" alt="Certification 4" loading="lazy">
+              <div class="portfolio-item__overlay" aria-hidden="true"><i class="fa fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div class="portfolio-item reveal">
+            <a href="img/portfolio/portfolio-05-large.jpg" data-lightbox="certifications" title="Certification 5">
+              <img src="img/portfolio/portfolio-05-thumbnail.jpg" alt="Certification 5" loading="lazy">
+              <div class="portfolio-item__overlay" aria-hidden="true"><i class="fa fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div class="portfolio-item reveal delay-1">
+            <a href="img/portfolio/portfolio-06-large.jpg" data-lightbox="certifications" title="Certification 6">
+              <img src="img/portfolio/portfolio-06-thumbnail.jpg" alt="Certification 6" loading="lazy">
+              <div class="portfolio-item__overlay" aria-hidden="true"><i class="fa fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div class="portfolio-item reveal delay-2">
+            <a href="img/portfolio/portfolio-07-large.jpg" data-lightbox="certifications" title="Certification 7">
+              <img src="img/portfolio/portfolio-07-thumbnail.jpg" alt="Certification 7" loading="lazy">
+              <div class="portfolio-item__overlay" aria-hidden="true"><i class="fa fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div class="portfolio-item reveal delay-3">
+            <a href="img/portfolio/portfolio-08-large.jpg" data-lightbox="certifications" title="Certification 8">
+              <img src="img/portfolio/portfolio-08-thumbnail.jpg" alt="Certification 8" loading="lazy">
+              <div class="portfolio-item__overlay" aria-hidden="true"><i class="fa fa-search-plus"></i></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- ============================================================
+         CTA BANNER
+    ============================================================ -->
+    <section class="section-cta">
+      <div class="container">
+        <div class="cta-content reveal">
+          <h2 class="cta-title">Let&rsquo;s work together</h2>
+          <p class="cta-subtitle">Ready to build something amazing? I&rsquo;d love to hear from you.</p>
+          <a href="https://wa.me/qr/RSWEK6MSN4IHM1" target="_blank" rel="noopener noreferrer" class="btn btn-cta">
+            <i class="fa fa-whatsapp" aria-hidden="true"></i> Hire Monu
+          </a>
+        </div>
+      </div>
+    </section>
 
-
-
-
-		<div class="container-fluid">
-		    <!-- About 1 -->
-			<div class="row color-bg">
-				<div class="col-md-6 col-xs-12 nopadding features-intro-img">
-					<div class="about-image" style="background-image:url(img/about1.png)"></div><!-- about image 1 -->
-				</div>
-				<div class="col-md-6 col-xs-12 about-text">
-					<h6>Deeper About Me</h6><!-- headline-->
-					<p>My name is Munna, and I am a curious and motivated individual who enjoys learning new things and improving my skills. I have a strong interest in technology, research, and problem solving. I often work on academic and technical projects, especially in areas like artificial intelligence, machine learning, and embedded systems. I enjoy exploring how technology can be used to build practical solutions, such as spam email detection systems and low-power smart devices.
-            Along with my interest in technology. I have worked on ideas related to business branding and design, such as creating fashion brand concepts. This shows my ability to think both technically and creatively.
-            I am also passionate about sharing knowledge.
-            As a person, I am curious, persistent, and always looking for ways to grow. I enjoy solving challenges, learning new tools, and turning ideas into real projects. My goal is to continue developing my technical skills, contribute to innovative projects, and build solutions that are useful in real life.</p><br><!-- About Text 1 -->
-		<!--			<a href="index.html#team" class="weight-outline-btn">Read more</a> read more button  -->			
-				</div>
-			</div>
-			<!-- About 2 -->
-			<div class="row">
-				<div class="col-md-6 col-xs-12 about-text">
-					<h6>Graphic Designer</h6><!-- Headline -->
-					<p>I am a creative and certified Graphic Designer with a Level 3 qualification, specializing in modern and visually impactful design. I create professional logos, branding materials, social media designs, and marketing visuals that effectively communicate ideas.
-            With a strong understanding of design principles, color theory, and typography, I use industry-standard tools like Adobe Photoshop and Illustrator to bring creative concepts to life. </p><br><!-- About Text 2 -->
-			<!--		<a href="index.html#team" class="weight-outline-btn">Read more</a>	 read more button  -->				
-				</div>
-				<div class="col-md-6 col-xs-12 nopadding features-intro-img">
-					<div class="about-image" style="background-image:url(img/about2.png)"></div><!-- about image 2 -->
-				</div>
-			</div>
-			<!-- About 3 -->
-			<div class="row color-bg">
-				<div class="col-md-6 col-xs-12 nopadding features-intro-img">
-					<div class="about-image" style="background-image:url(img/about3.png)"></div><!-- about image 3 -->
-				</div>
-				<div class="col-md-6 col-xs-12 about-text">
-					<h6>Technology Enthusiast</h6><!-- Headline-->
-					<p>I am a passionate tech enthusiast with a strong interest in exploring new technologies and digital innovations. I enjoy learning about emerging trends in areas like web development, artificial intelligence, and smart systems. 
-            I constantly experiment with new tools and ideas to improve my skills and stay updated in the fast-changing tech world. My curiosity drives me to understand how technology works and how it can be used to solve real-life problems.</p><br><!-- About Text 3 -->
-			<!--		<a href="index.html#team" class="weight-outline-btn">Read more</a> read more button  -->					
-				</div>
-			</div>
-		</div>
-		<!-- ==========================
-        ABOUT SECTION END
-        =========================== -->	
-    <!-- ==========================
-        BLOG SECTION 
-        =========================== -->
-    <section class="text-center section-padding" id="blog">
-          <div class="container">
-        <!-- Headline -->
-        <div class="row">
-              <div class="col-md-12">
-                <h1 class="arrow">My <span>Projects</span>Details</h1>
-              </div>
-            </div><br><br>
-      
-      <!-- Blog Slider -->
-            <div class="row">
-              <div id="blogSlider">
-                <ul class="slides">
-                  <li>
-            <!-- Blog Entry 1 -->
-                    <div class="col-md-4 col-sm-6 col-xs-12 wp4">
-                      <div class="overlay-effect effects clearfix">
-                        <div class="img">
-                          <img src="img/blog1.jpg" class="grayscale img-responsive" alt="Blog Item"><!-- Blog Image -->
-                        </div>
-                      </div>
-            <br>
-                      <h2>Solar System Encyclopedia</h2><!-- Headline -->
-                      <p>A solar system encyclopedia project created with HTML and CSS utilizes div elements for planets, styled with CSS</p><!-- Description-->
-                    </div>
-          <!-- Blog Entry 2 -->
-                    <div class="col-md-4 col-sm-6 col-xs-12 wp4 delay-05s">
-                      <div class="overlay-effect effects clearfix">
-                        <div class="img">
-                          <img src="img/blog2.jpg" class="grayscale img-responsive" alt="Blog Item"><!-- Blog Image -->
-                        </div>
-                      </div>
-            <br>
-                      <h2>App Control Camera Car With ESP-32</h2><!-- Headline -->
-                      <p>An app-controlled camera car with an ESP32-CAM allows you to stream live video to your smartphone while navigating remotely. </p><!-- Description -->
-                    </div>
-          <!-- Blog Entry 3 -->
-                    <div class="col-md-4 col-sm-6 col-xs-12 wp4 delay-1s">
-                      <div class="overlay-effect effects clearfix">
-                        <div class="img">
-                          <img src="img/blog3.jpg" class="img-responsive"  class="grayscale" alt="Blog Item"><!-- Blog Image -->
-                        </div>
-                      </div>
-            <br>
-                      <h2>Smart Watch wirh ESP-32</h2><!-- Headline -->
-                      <p>ESP32 watch project is a popular way to explore wearable technology, ranging from beginner-friendly breadboard setups to advanced custom PCB designs.</p><!-- Description-->
-                    </div>
-                  </li>
-                  <li>
-
-                    
-            <!-- Blog Entry 1 -->
-                    <div class="col-md-4 col-sm-6 col-xs-12 wp4">
-                      <div class="overlay-effect effects clearfix">
-                        <div class="img">
-                          <img src="img/blog1.jpg" class="grayscale img-responsive" alt="Blog Item"><!-- Blog Image -->
-                        </div>
-                      </div>
-            <br>
-                      <h2>Solar System Encyclopedia</h2><!-- Headline -->
-                      <p>A solar system encyclopedia project created with HTML and CSS utilizes div elements for planets, styled with CSS</p><!-- Description-->
-                    </div>
-          <!-- Blog Entry 2 -->
-                    <div class="col-md-4 col-sm-6 col-xs-12 wp4 delay-05s">
-                      <div class="overlay-effect effects clearfix">
-                        <div class="img">
-                          <img src="img/blog2.jpg" class="grayscale img-responsive" alt="Blog Item"><!-- Blog Image -->
-                        </div>
-                      </div>
-            <br>
-                      <h2>App Control Camera Car With ESP-32</h2><!-- Headline -->
-                      <p>An app-controlled camera car with an ESP32-CAM allows you to stream live video to your smartphone while navigating remotely. </p><!-- Description -->
-                    </div>
-          <!-- Blog Entry 3 -->
-                    <div class="col-md-4 col-sm-6 col-xs-12 wp4 delay-1s">
-                      <div class="overlay-effect effects clearfix">
-                        <div class="img">
-                          <img src="img/blog3.jpg" class="img-responsive"  class="grayscale" alt="Blog Item"><!-- Blog Image -->
-                        </div>
-                      </div>
-            <br>
-                      <h2>Smart Watch wirh ESP-32</h2><!-- Headline -->
-                      <p>ESP32 watch project is a popular way to explore wearable technology, ranging from beginner-friendly breadboard setups to advanced custom PCB designs.</p><!-- Description-->
-                    </div>
-                      </div>
-                  </li>
-                </ul>
-              </div>
+    <!-- ============================================================
+         TESTIMONIALS SECTION
+    ============================================================ -->
+    <section class="section section-testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">What clients <span class="text-primary">say</span></h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal">
+            <div class="testimonial-card__quote" aria-hidden="true"><i class="fa fa-quote-left"></i></div>
+            <p class="testimonial-card__text">Amazing experience. The teaching quality is very clear and easy to understand. Helped me improve a lot.</p>
+            <div class="testimonial-card__author">
+              <strong>Trisha</strong><span>Dhaka University</span>
             </div>
           </div>
-        </section>
-    <!-- ==========================
-        BLOG SECTION END
-        =========================== -->
-		
-		
-		
-		<!-- ==========================
-        PORTFOLIO SECTION
-    =========================== -->
-        <section class="swag text-center" id="portfolio">
-          <div class="container">
-		    <!-- Headline -->
-            <div class="row">
-              <h1 class="arrow">
-                Achieved <span>Certifications</span>
-              </h1>
+          <div class="testimonial-card reveal delay-1">
+            <div class="testimonial-card__quote" aria-hidden="true"><i class="fa fa-quote-left"></i></div>
+            <p class="testimonial-card__text">Very responsible and hardworking person. Always supportive and explains everything properly.</p>
+            <div class="testimonial-card__author">
+              <strong>Rohan</strong><span>CreativeLap CEO</span>
             </div>
           </div>
-        </section>
-
-        <div class="container">
-          <div class="row row-offset-0">
-  				 
-          <!-- PORTFOLIO ITEM 1 -->
-          <div class="col-md-3 col-sm-6 col-xs-12">
-              <div class="overlay-effect effects clearfix">
-                  <div class="img">
-                      <a href="img/portfolio/portfolio-01-large.jpg" data-lightbox="roadtrip" title="Project One - Lorem Ipsum"><img class="grayscale" src="img/portfolio/portfolio-01-thumbnail.jpg" alt="Portfolio Item"></a>
-                  </div>
-              </div>
-          </div>
-  	    <!-- PORTFOLIO ITEM END -->
-  	
-  	    <!-- PORTFOLIO ITEM 2 -->
-          <div class="col-md-3 col-sm-6 col-xs-12">
-              <div class="overlay-effect effects clearfix">
-                  <div class="img">
-                      <a href="img/portfolio/portfolio-02-large.jpg" data-lightbox="roadtrip" title="Project Two - Lorem Ipsum"><img class="grayscale" src="img/portfolio/portfolio-02-thumbnail.jpg" alt="Portfolio Item"></a>
-                  </div>
-              </div>
-          </div>
-  	    <!-- PORTFOLIO ITEM END -->
-  					
-  		<!-- PORTFOLIO ITEM 3 -->
-          <div class="col-md-3 col-sm-6 col-xs-12">
-              <div class="overlay-effect effects clearfix">
-                  <div class="img">
-                      <a href="img/portfolio/portfolio-03-large.jpg" data-lightbox="roadtrip" title="Project Three - Lorem Ipsum"><img class="grayscale" src="img/portfolio/portfolio-03-thumbnail.jpg" alt="Portfolio Item"></a>
-                  </div>
-              </div>
-          </div>
-  	    <!-- PORTFOLIO ITEM END -->
-  					
-  		<!-- PORTFOLIO ITEM 4 -->
-          <div class="col-md-3 col-sm-6 col-xs-12 ">
-              <div class="overlay-effect effects clearfix">
-                  <div class="img">
-                      <a href="img/portfolio/portfolio-04-large.jpg" data-lightbox="roadtrip" title="Project Four - Lorem Ipsum"><img class="grayscale" src="img/portfolio/portfolio-04-thumbnail.jpg" alt="Portfolio Item"></a>
-                  </div>
-              </div>
-          </div>
-  	    <!-- PORTFOLIO ITEM END -->
-  	             
-          <!-- PORTFOLIO ITEM 5 -->
-          <div class="col-md-3 col-sm-6 col-xs-12 ">
-              <div class="overlay-effect effects clearfix">
-                  <div class="img">
-                      <a href="img/portfolio/portfolio-05-large.jpg" data-lightbox="roadtrip" title="Project Five - Lorem Ipsum"><img class="grayscale" src="img/portfolio/portfolio-05-thumbnail.jpg" alt="Portfolio Item"></a>
-                  </div>
-              </div>
-          </div>
-  	    <!-- PORTFOLIO ITEM END -->
-  	
-  	    <!-- PORTFOLIO ITEM 6 -->
-          <div class="col-md-3 col-sm-6 col-xs-12">
-              <div class="overlay-effect effects clearfix">
-                  <div class="img">
-                      <a href="img/portfolio/portfolio-06-large.jpg" data-lightbox="roadtrip" title="Project Six - Lorem Ipsum"><img class="grayscale" src="img/portfolio/portfolio-06-thumbnail.jpg" alt="Portfolio Item"></a>
-                  </div>
-              </div>
-          </div>
-  	    <!-- PORTFOLIO ITEM END -->
-  					
-  		<!-- PORTFOLIO ITEM 7 -->
-          <div class="col-md-3 col-sm-6 col-xs-12">
-              <div class="overlay-effect effects clearfix">
-                  <div class="img">
-                      <a href="img/portfolio/portfolio-07-large.jpg" data-lightbox="roadtrip" title="Project Seven - Lorem Ipsum"><img class="grayscale" src="img/portfolio/portfolio-07-thumbnail.jpg" alt="Portfolio Item"></a>
-                  </div>
-              </div>
-          </div>
-  	    <!-- PORTFOLIO ITEM END -->
-  					
-  		<!-- PORTFOLIO ITEM 8 -->
-          <div class="col-md-3 col-sm-6 col-xs-12">
-              <div class="overlay-effect effects clearfix">
-                  <div class="img">
-                      <a href="img/portfolio/portfolio-08-large.jpg" data-lightbox="roadtrip" title="Project Eight - Lorem Ipsum"><img class="grayscale" src="img/portfolio/portfolio-08-thumbnail.jpg" alt="Portfolio Item"></a>
-                  </div>
-              </div>
-          </div>
-  	    <!-- PORTFOLIO ITEM END -->
-        </div><!--/row-->
-      </div><!--/.container-->
-		<!-- ==========================
-        PORTFOLIO SECTION END
-        =========================== -->
-			
-
-
-			
-		<!-- ==========================
-        CUSTOM SPACER
-        =========================== -->
-		<div class="spacer-cta text-center">
-          <div class="container">
-            <div class="row">
-              <div class="col-md-12 col-sm-12 col-xs-12">
-                <a href="https://wa.me/qr/RSWEK6MSN4IHM1" class="outline-btn">Hire Monu</a>
-              </div>
+          <div class="testimonial-card reveal delay-2">
+            <div class="testimonial-card__quote" aria-hidden="true"><i class="fa fa-quote-left"></i></div>
+            <p class="testimonial-card__text">Professional behaviour and quality work. Highly recommended for design or development projects.</p>
+            <div class="testimonial-card__author">
+              <strong>Tom Davis</strong><span>GreenWonder</span>
             </div>
           </div>
         </div>
-		<!-- ==========================
-        CUSTOM SPACER END
-        =========================== -->
-		
-        
-		
-		<!-- ==========================
-        CLIENT SECTION 
-        =========================== -->
-		<div class="container-fluid">
-			<div class="row color-bg">
-				<!-- Left Image -->
-				<div class="col-md-6 col-xs-12 nopadding features-intro-img wow fadeInLeft">
-					<div class="about-image" style="background-image:url(img/clients.png)"></div>
-				</div>
-				<!-- Clients / Testimonials -->
-				<div class="col-md-6 col-xs-12 nopadding about-text">
-				<h6>What our clients said</h6>
-					<div id="clientSlider">
-					   <ul class="slides">
-					       <li><p>Amazing experience. The teaching quality is very clear and easy to understand. Helped me improve a lot. <br>	<small>- Trisha, Dhaka University</small></p></li>
-						   <li><p>Very जिम्मेदार and hardworking person. Always supportive and explains everything properly. <br>	<small>- Rohan, CreativeLap CEO</small></p></li>
-						  <li><p>Professional behavior and decent quality work. Recommended. <br>	<small>- Tom Davis, GreenWonder</small></p>	</li>
-					   </ul>
-					</div>
-				</div>
-			</div>
-		</div>
-		<!-- ==========================
-        CLIENTS SECTION END
-        =========================== -->
-		
-		
-		
-		
-		
-		<!-- ==========================
-        NEWSLETTER SECTION 
-        =========================== -->
-        <section>
-		<div class="container-fluid">
-				<div class="row color-bg">
-				    <div class="col-md-6 col-xs-12 nopadding subscribe text-center">
-					 <h1><i class="fa fa-paper-plane"></i><span>Subscribe our Newsletter</span></h1><!-- Heading -->
-                     <form action="index.html#">
-                       <input type="text" name="" value="" placeholder="" required><!-- E-Mail -->
-                       <input type="submit" name="" value="Send"><!-- Submit Button -->
-                    </form>   
-					</div>
-					<div class="col-md-6 col-xs-12 nopadding features-intro-img">
-						 <div class="about-image" style="background-image:url(img/newsletter.png)"></div><!-- Right Image -->
-					</div>
-				</div>
-			</div>
-        </section>
-		<!-- ==========================
-        NEWSLETTER SECTION END
-        =========================== -->
+      </div>
+    </section>
 
 		
 		
-		<!-- ==========================
-        CONTACT SECTION
-        =========================== -->
-        <section class="text-center section-padding contact-wrap" id="contact">
-		  <!-- To Top Button -->
-          <a href="index.html#top" class="up-btn"><i class="fa fa-chevron-up"></i></a>
-          <div class="container">
-		    <!-- Headline -->
-            <div class="row">
-              <div class="col-md-12">
-                <h1 class="arrow">Drop <span>me</span> a line</h1>
-              </div>
-            </div>
-            <div class="row contact-details">
-			  <!-- Adress Box -->
-              <div class="col-md-4 col-sm-4 col-xs-12">
-                <div class="dark-box box-hover">
-                  <h2><i class="fa fa-map-marker"></i><span>Address</span></h2>
-                  <p>Kawnia, Sadar, Barishal-8200</p>
+
+    <!-- ============================================================
+         CONTACT SECTION
+    ============================================================ -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Drop <span class="text-primary">me</span> a line</h2>
+        </div>
+
+        <div class="contact-cards">
+          <div class="contact-card reveal">
+            <div class="contact-card__icon" aria-hidden="true"><i class="fa fa-map-marker"></i></div>
+            <h4 class="contact-card__label">Address</h4>
+            <p class="contact-card__value">Kawnia, Sadar, Barishal-8200</p>
+          </div>
+          <div class="contact-card reveal delay-1">
+            <div class="contact-card__icon" aria-hidden="true"><i class="fa fa-phone"></i></div>
+            <h4 class="contact-card__label">Phone</h4>
+            <p class="contact-card__value">+880 170-8115-321</p>
+          </div>
+          <div class="contact-card reveal delay-2">
+            <div class="contact-card__icon" aria-hidden="true"><i class="fa fa-envelope"></i></div>
+            <h4 class="contact-card__label">Email</h4>
+            <p class="contact-card__value">
+              <a href="mailto:apurbamunna22@gmail.com">apurbamunna22@gmail.com</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-body reveal">
+          <div class="contact-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58894.16672318419!2d90.31172523809104!3d22.69530892735674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x37553407fbece487%3A0x5d069b9599d4414a!2sBarishal!5e0!3m2!1sen!2sbd!4v1773545950904!5m2!1sen!2sbd"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Location &mdash; Barishal, Bangladesh">
+            </iframe>
+          </div>
+          <div class="contact-form">
+            <form role="form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">Your Name</label>
+                  <input type="text" id="contact-name" class="form-input" placeholder="Apurba Munna" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">Email Address</label>
+                  <input type="email" id="contact-email" class="form-input" placeholder="you@example.com" required autocomplete="email">
                 </div>
               </div>
-			  <!-- Phone Number Box -->
-              <div class="col-md-4 col-sm-4 col-xs-12">
-                <div class="dark-box box-hover">
-                  <h2><i class="fa fa-mobile"></i><span>Phone</span></h2>
-                  <p>+880 170-8115-321</p>
-                </div>
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea id="contact-message" class="form-input form-textarea" placeholder="Tell me about your project..." required></textarea>
               </div>
-			  <!-- E-Mail Box -->
-              <div class="col-md-4 col-sm-4 col-xs-12">
-                <div class="dark-box box-hover">
-                  <h2><i class="fa fa-paper-plane"></i><span>Email</span></h2>
-                  <p><a href="index.html#">apurbamunna22@gmail.com</a></p>
-                </div>
-              </div>
-            </div>
-			<div class="row">
-			  <!-- Google Maps (Change your Settings below) -->
-			  <div class="col-md-6 col-sm-12 col-xs-12">
-			    <div class="map-responsive">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58894.16672318419!2d90.31172523809104!3d22.69530892735674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x37553407fbece487%3A0x5d069b9599d4414a!2sBarishal!5e0!3m2!1sen!2sbd!4v1773545950904!5m2!1sen!2sbd" width="500" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <button type="submit" class="btn btn-primary btn-full">
+                Send Message <i class="fa fa-paper-plane" aria-hidden="true"></i>
+              </button>
+            </form>
           </div>
-			  </div>
-			  <!-- Contact Form -->
-			  <div class="col-md-6 col-sm-12 col-xs-12 contact">
-			     <form role="form">
-				            <!-- Name -->
-                            <div class="row">
-                                <div class="col-md-6 col-sm-6 col-xs-12">
-								    <!-- E-Mail -->
-                                    <div class="form-group">
-                                        <input type="text" class="form-control" placeholder="Your name">
-                                    </div>
-                                </div>
-                                <div class="col-md-6 col-sm-6 col-xs-12">
-								    <!-- Phone Number -->
-                                    <div class="form-group">
-                                        <input type="email" class="form-control" placeholder="Email address">
-                                    </div>
-                                </div>
-                            </div>
-							<!-- Message Area -->
-                            <div class="form-group">
-                                <textarea class="form-control" placeholder="Write you message here..." style="height:232px;"></textarea>
-                            </div>
-							<!-- Subtmit Button -->
-                            <button type="submit" class="btn btn-send">
-                                Send message
-                            </button>
-                        </form>
-			  </div>
-			</div>
-			<br>
-			<!-- Social Buttons - use font-awesome, past in what you want -->
-            <div class="row">
-              <div class="col-md-12">
-                <ul class="social-buttons">
-                  <li><a href="https://github.com/munnamonu0522-cyber" class="social-btn"><i class="fa fa-github"></i></a></li><!-- Git Hub -->
-                  <li><a href="https://www.linkedin.com/in/apurba-chandra-halder/" class="social-btn"><i class="fa fa-linkedin"></i></a></li><!-- LinkedIn -->
-                  <li><a href="https://x.com/Monu128828" class="social-btn"><i class="fa fa-twitter"></i></a></li><!-- twitter -->
-                  <li><a href="https://www.facebook.com/profile.php?id=61577438739479" class="social-btn"><i class="fa fa-facebook"></i></a></li><!-- facebook -->
-				          <li><a href="https://www.reddit.com/user/Monu0522/" class="social-btn"><i class="fa fa-reddit"></i></a></li><!-- Reddit -->
-				          <li><a href="https://www.youtube.com/@techroasterbd914" class="social-btn"><i class="fa fa-youtube"></i></a></li><!-- youtube -->
-                </ul>
-              </div>
-            </div>
+        </div>
+
+        <div class="social-links reveal">
+          <a href="https://github.com/munnamonu0522-cyber" class="social-link" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fa fa-github" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/in/apurba-chandra-halder/" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin" aria-hidden="true"></i></a>
+          <a href="https://x.com/Monu128828" class="social-link" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com/profile.php?id=61577438739479" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+          <a href="https://www.reddit.com/user/Monu0522/" class="social-link" aria-label="Reddit" target="_blank" rel="noopener noreferrer"><i class="fa fa-reddit" aria-hidden="true"></i></a>
+          <a href="https://www.youtube.com/@techroasterbd914" class="social-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fa fa-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FOOTER
+    ============================================================ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <span class="footer-logo" aria-hidden="true">AM</span>
+            <p>Apurba Munna &mdash; Web Developer &amp; Designer</p>
           </div>
-        </section>
-		<!-- ==========================
-        CONTACT SECTION END
-        =========================== -->
-		
-		
-		
-		<!-- ==========================
-        FOOTER SECTION
-        =========================== -->
-        <footer>
-          <div class="container">
-            <div class="row">
-              <div class="col-md-12 text-center">
-                <p>All Rights Reserved. &copy; 2025 <a href="http://www.goodbuybangladesh.com">Monu</a>
-              </div>
-            </div>
-          </div>
-        </footer>
-		<!-- ==========================
-        FOOTER SECTION END
-        =========================== -->		
-		
-		
-    <!-- jQuery -->
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#service">Services</a>
+            <a href="#blog">Projects</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Apurba Munna. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <a href="#top" class="back-to-top" id="back-to-top" aria-label="Back to top">
+      <i class="fa fa-chevron-up" aria-hidden="true"></i>
+    </a>
+
+    <!-- ============================================================
+         SCRIPTS
+    ============================================================ -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
-    <!-- SmoothScroll -->           
-    <script type="text/javascript" src="assets/smoothscroll/smoothscroll.js"></script>
-    <!-- Bootstrap -->
-    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
-	<!-- Waypoints -->
-	<script src="js/waypoints.min.js"></script>
-    <!-- classie.js -->
-	<script src="js/classie.js"></script>
-    <!-- FlexSlider -->
-    <script src="assets/flexslider/jquery.flexslider.js"></script>
-	<!-- Modernizr -->
-    <script src="js/modernizr.js"></script>
-	<!-- Text Rotator -->
-	<script src="assets/textrotator/jquery.simple-text-rotator.js"></script>
-	<!-- Lightbox.js -->
     <script src="assets/lightbox/js/lightbox.min.js"></script>
-    <!-- Google Maps --> 
-    <script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDeKBBPJTG3v5w3cNPAgM6ZsJiPyL1mP_o&amp;sensor=false"></script>
-	<!-- Theme JavaScript Core -->
-	<script src="js/main.js"></script>
-	<script src="js/script.js"></script>
-
-	<!-- GOOGLE MAPS DATA -->
-    <script type="text/javascript">
-    // When the window has finished loading create our google map below
-        google.maps.event.addDomListener(window, 'load', init);
-    
-        function init() {
-            // Basic options for a simple Google Map
-            // For more options see: https://developers.google.com/maps/documentation/javascript/reference#MapOptions
-            var mapOptions = {
-                // How zoomed in you want the map to start at (always required)
-                zoom: 15,
-                
-                scrollwheel: false,
-
-                // The latitude and longitude to center the map (always required)
-                center: new google.maps.LatLng(40.68961985411178, -74.01618003845215), // New York 
-
-                // How you would like to style the map. 
-                // This is where you would paste any style found on Snazzy Maps.
-                styles: [	{		featureType:'water',		stylers:[{color:'#F2F2F2'},{visibility:'on'}]	},{		featureType:'landscape',		stylers:[{color:'#FFFFFF'}]	},{		featureType:'road',		stylers:[{saturation:-100},{lightness:45}]	},{		featureType:'road.highway',		stylers:[{visibility:'simplified'}]	},{		featureType:'road.arterial',		elementType:'labels.icon',		stylers:[{visibility:'off'}]	},{		featureType:'administrative',		elementType:'labels.text.fill',		stylers:[{color:'#ADADAD'}]	},{		featureType:'transit',		stylers:[{visibility:'off'}]	},{		featureType:'poi',		stylers:[{visibility:'off'}]	}]
-            };
-
-            // Get the HTML DOM element that will contain your map 
-            // We are using a div with id="map" seen below in the <body>
-            var mapElement = document.getElementById('googlemaps');
-
-            // Create the Google Map using out element and options defined above
-            var map = new google.maps.Map(mapElement, mapOptions);
-        }
-	
+    <script src="assets/textrotator/jquery.simple-text-rotator.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+      if (typeof lightbox !== 'undefined') {
+        lightbox.option({ resizeDuration: 200, wrapAround: true, disableScrolling: true });
+      }
     </script>
-	
-	<!-- TEXT ROTATOR SETTINGS -->
-    <script type="text/javascript">
-    $(".rotate").textrotator({
-      animation: "fade", // You can pick the way it animates when rotating through words. Options are dissolve (default), fade, flip, flipUp, flipCube, flipCubeUp and spin.
-      separator: ",", // If you don't want commas to be the separator, you can define a new separator (|, &, * etc.) by yourself using this field.
-      speed: 2000 // How many milliseconds until the next word show.
-    });
-    </script>
-	
-    </body>
+  </body>
 </html>
+
